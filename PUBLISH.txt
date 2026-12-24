@@ -1,0 +1,17 @@
+NAGI STUDIOS - PUBLISH ON GITHUB
+
+1. Unzip this ZIP on your computer.
+2. Sign in at https://github.com/new
+3. Create a public repository named gta-enhanced-lspdfr-manager (choose your own GitHub owner). Do not add a generated README because one is supplied.
+4. Use the repository's upload files action. Upload the individual files from this folder (not the ZIP itself). Commit changes.
+5. Open Settings > Pages. Under Build and deployment choose Deploy from a branch, then main and / (root); save.
+6. Wait for GitHub Pages deployment. The URL appears in the Pages settings, typically https://YOUR-USERNAME.github.io/gta-enhanced-lspdfr-manager/.
+7. In repository Settings > General > Features, enable Issues. Optionally enable Discussions for community Q&A. Add the actual Pages URL to the repository About section.
+8. Test the download, checksum, mod search, support-question form and mobile layout; run a controlled Windows test of the BAT before encouraging widespread use.
+
+The site is static. It generates questions locally and opens a GitHub issue draft when hosted under the standard project GitHub Pages URL. It has no chat server or AI answering questions. Users must sign in to GitHub and submit their own issue.
+
+Official docs:
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+Choose a suitable license if you want to grant others permission to redistribute or modify your manager. The site does not claim a license on your behalf. Third-party mods are not included.
