@@ -1,0 +1,22 @@
+NAGI STUDIOS - PUBLISH THE DEMO AND WEBSITE
+
+Your existing repository:
+https://github.com/NagiStudios/Mod-Manager-for-GTA-5-Enhanced
+
+1. Extract the ZIP.
+2. Open your repository on GitHub, use Add file > Upload files.
+3. Upload the files from the ZIP into the main branch root (not the ZIP itself and not inside another subfolder). Commit the changes.
+4. In Settings > Pages, choose Deploy from a branch, main, / (root). Save if not already enabled.
+5. Wait for deployment to finish. Test these expected URLs:
+Website: https://nagistudios.github.io/Mod-Manager-for-GTA-5-Enhanced/
+Interactive demo: https://nagistudios.github.io/Mod-Manager-for-GTA-5-Enhanced/demo.html
+
+The demo is only a browser simulation; it cannot access or change game files.
+The real manager remains available from:
+https://github.com/NagiStudios/Mod-Manager-for-GTA-5-Enhanced/releases/tag/v0.2.0-preview
+
+The main website and README link to the demo. The preview PNGs are illustrative images, not real Windows or browser screenshots.
+
+Optional: attach demo.html and both preview PNGs to the existing GitHub pre-release as additional assets. Do not replace the BAT just for this website update: its bytes have not changed.
+Enable Issues in Settings > General if needed. Test Discord, release links and demo navigation after publishing.
+The expected Pages URLs are not guaranteed to work until GitHub completes deployment.
